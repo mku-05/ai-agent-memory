@@ -1,0 +1,22 @@
+[project]
+name = "agent-memory"
+version = "0.1.0"
+description = "Local agent context service with Redis + semantic retrieval"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.110",
+  "uvicorn>=0.27",
+  "redis>=5.0",
+  "numpy>=1.26",
+  "requests>=2.31",
+  "watchdog>=4.0",
+  "pyyaml>=6.0",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
